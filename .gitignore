@@ -7,3 +7,8 @@ next-env.d.ts
 .vercel/
 .aws/
 .codex/
+
+PROMPT.md
+INTERVIEW_QA.md
+.aws/
+.codex/
